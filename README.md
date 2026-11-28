@@ -37,3 +37,11 @@ MIT — use this code however you want.
 
 Get the full book with detailed explanations, architecture diagrams, and production tips:
 **[Build AI-Powered Flutter Apps](https://gumroad.com/)** *(link coming soon)*
+
+## ❤️ Support
+
+If this project helps you build AI-powered Flutter apps, you can explore my other open-source tools or support my work:
+
+- ☕ Buy me a coffee: https://buymeacoffee.com/byackee
+- 🌐 All my projects & links: https://byackee.github.io/
+- 💎 Crypto (EVM — ETH, Base, Polygon, Arbitrum, BNB): `0x7f57f6ad25c501deb2fcaca863264f593efe31d8`
